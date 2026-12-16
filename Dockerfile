@@ -2,7 +2,7 @@ FROM jupyter/datascience-notebook
 
 RUN pip install pandas
 
-COPY analysis.ipynb /home/jovyan/work/
+COPY analysis.ipynb books.csv /home/jovyan/work/
 
 WORKDIR /home/jovyan/work
 
